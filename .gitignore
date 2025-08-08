@@ -1,0 +1,48 @@
+# Mac OS system files
+.DS_Store
+
+# Windows system files
+Thumbs.db
+desktop.ini
+
+# Node modules, if any
+node_modules/
+
+# Ignored PHPStorm project files
+.idea/
+*.iml
+
+# Compiled files
+*.log
+*.cache
+
+# WordPress core files (don't include core in the repository)
+wp-admin/
+wp-includes/
+
+# Ignoring all WordPress plugin uploads and cache files
+wp-content/uploads/
+wp-content/cache/
+
+# Ignore build or temporary folders
+build/
+dist/
+.temp/
+.tmp/
+.vscode/
+
+# Composer dependencies, if used
+vendor/
+
+# Ignoring specific assets
+assets/**/*.map
+
+# Ignore any files related to testing
+tests/
+phpunit.xml
+phpunit.xml.dist
+
+# Environment configuration
+.env
+.env.local
+.env.*
